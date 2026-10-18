@@ -10,16 +10,15 @@ environment {
     XDG_CURRENT_DESKTOP "niri"
     QT_QPA_PLATFORMTHEME "gtk3"
     TERMINAL "kitty"
-    __NV_PRIME_RENDER_OFFLOAD "1"
-    __GLX_VENDOR_LIBRARY_NAME "nvidia"
-    WLR_NO_HARDWARE_CURSORS "1"
+    // Обычные приложения используют GPU композитора; для NVIDIA: prime-run <команда>.
 }
 
 debug {
     honor-xdg-activation-with-invalid-serial
 
-    render-drm-device "/dev/dri/by-path/pci-0000:01:00.0-render"
-    wait-for-frame-completion-before-queueing
+    // Встроенный экран подключён к AMD. NVIDIA остаётся доступна для внешних выходов.
+    // Выбор GPU применяется после нового входа в сессию Niri.
+    render-drm-device "/dev/dri/by-path/pci-0000:05:00.0-render"
 }
 
 hotkey-overlay {
