@@ -19,7 +19,7 @@
 ## Зависимости
 
 ```bash
-sudo pacman -S --needed niri polkit-kde-agent kitty firefox nautilus
+sudo pacman -S --needed niri polkit-kde-agent kitty firefox nautilus fuzzel jq
 paru -S noctalia-git
 ```
 
@@ -71,6 +71,7 @@ NVIDIA не отключается и остаётся доступна для �
 | --- | --- |
 | `Mod+Return` | Kitty |
 | `Mod+D` | Launcher Noctalia |
+| `Mod+Shift+D` | Поиск открытых окон на всех рабочих столах |
 | `Mod+B` / `Mod+E` | Firefox / Nautilus |
 | `Mod+Alt+L` | Экран блокировки Noctalia |
 | `Mod+стрелки` | Фокус окна |

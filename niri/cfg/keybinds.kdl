@@ -12,6 +12,9 @@ binds {
 
 
     // Фокус окон / Window focus
+    Mod+Shift+D repeat=false hotkey-overlay-title="Search open windows / Поиск открытых окон" {
+        spawn-sh "sh \"${XDG_CONFIG_HOME:-$HOME/.config}/niri/cfg/search-windows.sh\""
+    }
     Mod+Q { close-window; }
     Mod+Left  { focus-column-left; }
     Mod+H     { focus-column-left; }

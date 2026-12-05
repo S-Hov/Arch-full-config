@@ -2,6 +2,8 @@ adw-gtk-theme
 btop
 fastfetch
 fish
+fuzzel
+jq
 kitty
 niri
 nwg-look
