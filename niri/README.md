@@ -19,7 +19,7 @@
 ## Зависимости
 
 ```bash
-sudo pacman -S --needed niri polkit-kde-agent kitty firefox nautilus fuzzel jq
+sudo pacman -S --needed niri polkit-kde-agent kitty firefox nautilus
 paru -S noctalia-git
 ```
 
